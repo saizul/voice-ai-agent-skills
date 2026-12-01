@@ -1,0 +1,33 @@
+{
+  "name": "voice-ai-agent-skills",
+  "description": "Agent Skills for voice AI receptionists: prompt review, call intake validation and webhook reliability.",
+  "owner": {
+    "name": "Saizul Amin",
+    "url": "https://github.com/saizul"
+  },
+  "plugins": [
+    {
+      "name": "voice-ai-agent-skills",
+      "source": "./",
+      "description": "Agent Skills for building inbound voice AI receptionists that are safe to put on a real phone line: prompt review for disclosure, emergencies, handoff and over-promising; validation of structured call intake records; and webhook duplicate/replay audits with bounded retry planning.",
+      "category": "ai-agents",
+      "tags": [
+        "voice-ai",
+        "ai-agents",
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "retell",
+        "vapi",
+        "twilio",
+        "webhooks",
+        "idempotency"
+      ],
+      "skills": [
+        "./skills/voice-agent-prompt-review",
+        "./skills/call-intake-validator",
+        "./skills/webhook-reliability-check"
+      ]
+    }
+  ]
+}
